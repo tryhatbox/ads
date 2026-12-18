@@ -1,0 +1,18 @@
+{
+  "name": "hatbox-ads",
+  "version": "1.0.0",
+  "description": "See every ad your competitor is paying for on Facebook and Instagram, which ones have run the longest (their winners), and the angles behind them. Say \"set up hatbox ad spy\" after installing.",
+  "author": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "homepage": "https://tryhatbox.com/ads",
+  "repository": "https://github.com/tryhatbox/ads",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "hatbox",
+    "mcp",
+    "facebook-ads"
+  ]
+}

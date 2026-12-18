@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-ads",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-ads",
+      "source": "./",
+      "description": "See every ad your competitor is paying for on Facebook and Instagram, which ones have run the longest (their winners), and the angles behind them. Say \"set up hatbox ad spy\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Ad Spy by tryhatbox.com: See every ad your competitor is paying for on Facebook and Instagram, which ones have run the longest (their winners), and the angles behind them. Say \"set up hatbox ad spy\" after installing."
+  }
+}
